@@ -1,0 +1,4 @@
+python>=3.10
+gpt4all>=2.7.0
+gradio
+ollama
